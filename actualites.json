@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "articles": [
+    {
+      "date": "22/12/2026",
+      "tag": "Veille automatique",
+      "title": "La France contrainte d’emprunter 340 milliards d’euros en 2027, un record - Le Figaro",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXzF1U1lDSEVvN0RjM2RORFc0V3VldDVnWERDeVFDV1JTdjdCWUdwdnRCNTJ4eXlUa24wVVpZOU9udHdGUWZKTG0yUjRCMjY0TC1HWUd4UGtVeExwVlBqUEtXR2tqc1hsT2xmeWFwR2RPWmtSbUUyZ1lPSnoxMEc4dkdwTHZzaTVwUnZTREpZVnJtbkJpQm9PZlprb3hlbXdUd0hnUjdUMmNrWEZvSWZ3TU1EWWtlQUlT?oc=5"
+    },
     {
       "date": "21/12/2026",
       "tag": "Veille automatique",
