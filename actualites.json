@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "articles": [
+    {
+      "date": "31/12/2026",
+      "tag": "Veille automatique",
+      "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel - Le Monde.fr",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbV9ISl9lV0xMSWJadnNSblVjbkt1RmEtUzBFY29SSXFtWXFXdXRwakZNMVFvZEU4Q2R4eDJYQWtyd1hGM0VyTXRZOGdoODg2cG9MMElwSXFwbVlULUZtNS0zb0sydjVUamZUdVRmV3hsUXJuMzZ0clRiMkRzTkhxV1JXOGNhbzZFNXBacmh3OE8yemFhZVdRYm0wa1N0LWdSbnpXbHowWXlIMEg0dVJnbjhWUWh2Z2JEUjF4Q0tpV29kbkg3THZwVElmbDVPZE5YTURhREdwU0tyeU56TVc4dUZqVkJ3ZUhMZjNJ?oc=5"
+    },
+    {
+      "date": "31/12/2026",
+      "tag": "Veille automatique",
+      "title": "Après la validation du Conseil constitutionnel, le budget 2027 promulgué au Journal officiel - Le Figaro",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRV9EMTh0XzJOb3FLR215Z2Ytb3FFbjdheWVlSzRjNjdhb3NrbVRPdE5aaU9FVml2dXFvcml6bEJfNDBPRWViODdHbWZ1U0tOeV9xSjBvNkxQU0U3UnlyM2lCVE80Mk05bUNpcFp2Rm4wOEZsR1JsSERFbm9QX1A0bG4tbVlURkNSQjdOWEthbERLcWZFUFdtWVN0cHp1TXBNeDdTQUV0cHQxXzNDb0ZIaW9BRVBvSmp5ekVnUTFOWlZORnd3OWZjUFRrbXVsUHNpckE?oc=5"
+    },
+    {
+      "date": "31/12/2026",
+      "tag": "Veille automatique",
+      "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel, la France dotée d'un budget au 1er janvier pour la première fois depuis 2024 - franceinfo",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZlNhNXlxbURkLUh0WnZlczRkWUM2VHlIOUJwdldJcEZVSWt3MEowR3RyM2xXSDNycjZnS2w0S2c3ZkZlNG9ZbkM1YWVHVDFJdHoyWXo4QTY1cmpuS3Rtcm82OU5DSnZjWGlnYUlFdi1TM1NucEZRUVpyRk9EeldYMVJiUmczUlc0VjlVVzI5VU5IclN5c3FSQlBFR2xyVzFFQW9uS1VGcDNKWlZ5VjNUWnBzRkozdXZLYXNMTV93cE84SmpiSGFJUklBeEo1VE5NQXZQNDNrZkZjeW1UVFk0QW05Y1VYNldfLXhtdG1IM3NKdnB3c2xud2lZRDZzYnFQal90R19lYm1QODZtM0NQa1hzc2pnOTRYd0JyN01NNlpwYkJlckVMWkswUGRSaXhyU21ib3pha01kRzdpTG1z?oc=5"
+    },
     {
       "date": "30/12/2026",
       "tag": "Veille automatique",
@@ -12,6 +45,50 @@
       "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
       "source": "Ouest-France",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQnJzbHBSOWlUMW5KYXB0UkV6dU55YTM2NENfWFlKeUZYRmhBcFlncmZUckZJTmxUN2x3UVQ1eWlUbEU3Y0dGaUtmeXNOTlF6VmVvOHN0ZDdUWWZvX2pOTDFPUWdOWTVTbDg1bkFaLXJIVW1CczFOZXBhVDRiR2NTbWhjaFRhUldZcVF1cnJDZUZNV0ZYTXprUjYwcUJqVDJzWWVfMndkU0VtOWZ2U1lHaUpNMW1DbVcwZHBMQ0N1YWpkWld4a09QbEppX01hUFRiMURvN3lOQnlmMkFxS0JGR3NGNGpzT3dKTmlTcDlWOFZBOXE0U0o4YUVCemNZcFFoVmtlS3FvOGtJVUJKVXc?oc=5"
+    },
+    {
+      "date": "30/12/2026",
+      "tag": "Veille automatique",
+      "title": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans - Le Monde.fr",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUEJFWk1QSlNnS1QybDl1aWRZaS02TVJINDcwRDlqNGhSUUVDMlhPSmxtN0duU0RYaXd2M2s4VjFBcG1HSTM5bDhKd0g5NW5FVVI5dDNVSUxyazhCRUtqV2lVZURfWC1WMXpFcWdkRkhFLW4zQk00dm9qOWFod3R4RlBhVmd3UlJIalNTR2VmN2JETjlRbXFuN0s0Z1EzMFhDVzNEeDNZSXhwczJneE1LalFxNk14UHN4TlluZFhfc2JSVTQyOVZWOTZRakt1Sng4YnZ1Q1hmSExKTHJ6eGxLZmJiMHNnVGhFdjhsa0FYcnJ6UXBB?oc=5"
+    },
+    {
+      "date": "30/12/2026",
+      "tag": "Veille automatique",
+      "title": "Fiscalité des indemnités de licenciement, contrats de rachat d’électricité photovoltaïque… le Conseil constitutionnel valide l’essentiel du budget 2027 - Le Parisien",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVlzUHUyMWllMTJ3c1p4RkNFVFFwaW52ZFBlZEhjbElmd001UUtwc2Vmc2prWU5NSHFHc21YeVZkV2x1cHg1czBpX29qeUllQ2N1SVpidThXYjZBZFEzQTlfZ1h1cGJhU055VHdhOFZlaEpTZDAtYXkwTm0zVXNjS3M1UjFFUWFuRlNfUzFwb2otdHBRUERtQ1VMRHZ4QkJIdmJaTXFLVjdLbGlJRlRKdmM5cHA4dGhwRTktVjdoa282eEFrZS1Rd1l4amNHXzljMVBKNU45b1BjWHNYaXhYN2RXMzQzUQ?oc=5"
+    },
+    {
+      "date": "30/12/2026",
+      "tag": "Veille automatique",
+      "title": "Budget 2027 : la mesure polémique sur la rétroactivité fiscale des indemnités de licenciement validée par le Conseil constitutionnel - Le Parisien",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxObGdzLTBaV0daMlVaX1RSSHFMRGJJbl9SSW9lbW4wSXpMZlB1aUtuVER6X0wzZUczYnJqZ2p6dXBzZ2o3cXdWVUJ4R3ZpNFdNUlVQeVhISFhVbjdjdmdrUlNMelVJN055OS1GSUdwMGl2dHIwMV9vczItSmFCUzRhSGNwTEpKSzIxUHZEZnFETjZaN2JYUUxKaHdnSzRhQ2ZvcVk4OUlYS1RDOEJseUVUb0NSbVNlbE5UaElMUEY2SWEyc3VrSkpWWi1hNmNzUFRhU2ZoYzRVVHJGeHdnSVIxUXR2VjA0V19qcTdvY0dpc2w3UWNzUjdSR0lGdzJULUxiSjJmVU1DR29uTjFGRnVvdzN4ZzBMcXVJNU9YWk9oQmZpb0RQSkRpc2gzUlJxT2hweXEyM181MS1RQQ?oc=5"
+    },
+    {
+      "date": "30/12/2026",
+      "tag": "Veille automatique",
+      "title": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre - franceinfo",
+      "short": "Publication repérée dans la veille des finances publiques. Consultez la source originale pour les faits et les chiffres.",
+      "simple": "Cette fiche signale une publication récente. Son contenu n'a pas été résumé ni vérifié individuellement par la rédaction.",
+      "pro": "La veille est automatisée à partir d'un flux de référencement. Le titre et le lien ne constituent pas une validation indépendante des informations publiées.",
+      "why": "À consulter pour suivre les publications récentes sur la dette, le budget et les finances publiques.",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYlcweGM1T1Z5dG55T0xkMm9SdWdfdW0zU0g3c2xLYWx5SjZlNWViMEtqbUgtUVZxMDhhRnBDdEY4ZC0wVzRRU25RY1pIVXltNEx5bElpR0IxT3lpY2NaekVxNjZBZTg5aGpSWDdmSnFMeW5YU0FoTlhtaU1PcWRGVG1KN1NrTWJkcXh0MFRWTm10TGVhb3pBdDA2cm9MR1VVSnVNVDk3Sk9yUEkyUWdqb3pOWTlUeXN1NzNOekRZWUlXY01nVHBmd01SakVFWE12RldzQm1CZnZDZw?oc=5"
     },
     {
       "date": "24/12/2026",
